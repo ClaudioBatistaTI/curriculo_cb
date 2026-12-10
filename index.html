@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currículo Profissional — Portfólio Minimalista</title>
+  <meta name="description" content="Currículo profissional e portfólio digital responsivo, acessível e minimalista." />
+  <meta name="theme-color" content="#0f766e" />
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Currículo Profissional" />
+  <meta property="og:description" content="Experiência, formação, habilidades e projetos em uma página rápida, acessível e responsiva." />
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Tipografia limpa com fallback instantâneo do sistema -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Link de acessibilidade para navegação por teclado -->
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+
+  <!-- Região de avisos acessíveis para leitores de tela -->
+  <div id="sr-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Cabeçalho e Navegação Responsiva -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="nav-brand" aria-label="Ir para o topo da página">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="header-name">Currículo</span>
+      </a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Alternar tema claro e escuro"
+          aria-pressed="false"
+          title="Alternar tema"
+        >
+          <span class="theme-icon-light" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </span>
+          <span class="theme-icon-dark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          class="btn btn-subtle btn-sm admin-trigger"
+          id="open-admin-btn"
+          aria-haspopup="dialog"
+          aria-controls="admin-modal"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          <span>Editar Currículo</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn nav-toggle"
+          id="nav-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal da Landing Page -->
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-badge" id="availability-badge">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span id="availability-text">Disponível para oportunidades</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-name">Carregando...</h1>
+          <p class="hero-role" id="hero-role"></p>
+          <p class="hero-headline" id="hero-headline"></p>
+
+          <p class="hero-location" id="hero-location-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span id="hero-location"></span>
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contato" class="btn btn-primary">Entrar em contato</a>
+            <button type="button" class="btn btn-outline" id="print-cv-btn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              <span>Imprimir / PDF</span>
+            </button>
+          </div>
+
+          <div class="hero-socials" id="hero-socials" aria-label="Redes e links profissionais"></div>
+        </div>
+
+        <div class="hero-avatar-col" id="hero-avatar-col">
+          <div class="avatar-frame" id="avatar-frame" aria-hidden="true">
+            <img id="hero-avatar-img" src="" alt="" hidden />
+            <span id="hero-avatar-initials" class="avatar-initials">MC</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre Mim -->
+    <section class="section section-alt" id="sobre" aria-labelledby="heading-sobre">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="heading-sobre">Sobre mim</h2>
+        </div>
+        <div class="about-layout">
+          <p class="about-summary" id="about-summary"></p>
+          <div class="highlights-grid" id="about-highlights" aria-label="Destaques profissionais"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiência Profissional -->
+    <section class="section" id="experiencia" aria-labelledby="heading-experiencia">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="heading-experiencia">Experiência Profissional</h2>
+        </div>
+        <ol class="timeline" id="experience-list"></ol>
+      </div>
+    </section>
+
+    <!-- Formação Acadêmica -->
+    <section class="section section-alt" id="formacao" aria-labelledby="heading-formacao">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="heading-formacao">Formação &amp; Certificações</h2>
+        </div>
+        <div class="cards-grid cards-grid-2" id="education-list"></div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section class="section" id="habilidades" aria-labelledby="heading-habilidades">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="heading-habilidades">Habilidades &amp; Competências</h2>
+        </div>
+        <div class="cards-grid cards-grid-3" id="skills-list"></div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="section section-alt" id="projetos" aria-labelledby="heading-projetos">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="heading-projetos">Projetos em Destaque</h2>
+        </div>
+        <div class="cards-grid cards-grid-2" id="projects-list"></div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section" id="contato" aria-labelledby="heading-contato">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-intro">
+            <h2 class="section-title" id="heading-contato">Vamos conversar</h2>
+            <p class="contact-subtitle">
+              Aberto a novas oportunidades, parcerias e projetos. Escolha o canal mais conveniente abaixo.
+            </p>
+          </div>
+          <div class="contact-methods" id="contact-methods"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="footer-year"></span> <span id="footer-name">Currículo</span>.
+      </p>
+      <div class="footer-links">
+        <a href="#top" class="footer-link">Voltar ao topo</a>
+        <button type="button" class="footer-link-btn admin-trigger" id="footer-admin-btn">
+          Área Administrativa
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Visual de Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- =====================================================================
+       ÁREA ADMINISTRATIVA (Modal/Drawer Acessível com Prévia em Tempo Real)
+       ===================================================================== -->
+  <div
+    id="admin-modal"
+    class="admin-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="admin-dialog-title"
+    hidden
+  >
+    <div class="admin-backdrop" data-admin-close></div>
+
+    <div class="admin-panel" tabindex="-1">
+      <header class="admin-header">
+        <div>
+          <h2 id="admin-dialog-title" class="admin-title">Área Administrativa do Currículo</h2>
+          <p class="admin-subtitle">
+            Edite as informações com visualização em tempo real e exporte o <code>resume.json</code> para publicar no GitHub.
+          </p>
+        </div>
+        <button
+          type="button"
+          class="icon-btn"
+          id="close-admin-btn"
+          aria-label="Fechar área administrativa"
+          title="Fechar (Esc)"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </header>
+
+      <!-- Navegação por Abas Acessível -->
+      <div class="admin-tabs" role="tablist" aria-label="Seções do currículo">
+        <button type="button" role="tab" class="admin-tab is-active" aria-selected="true" aria-controls="tab-perfil" id="btn-tab-perfil" data-tab="perfil">Perfil</button>
+        <button type="button" role="tab" class="admin-tab" aria-selected="false" aria-controls="tab-sobre" id="btn-tab-sobre" data-tab="sobre" tabindex="-1">Sobre</button>
+        <button type="button" role="tab" class="admin-tab" aria-selected="false" aria-controls="tab-experiencia" id="btn-tab-experiencia" data-tab="experiencia" tabindex="-1">Experiência</button>
+        <button type="button" role="tab" class="admin-tab" aria-selected="false" aria-controls="tab-formacao" id="btn-tab-formacao" data-tab="formacao" tabindex="-1">Formação</button>
+        <button type="button" role="tab" class="admin-tab" aria-selected="false" aria-controls="tab-habilidades" id="btn-tab-habilidades" data-tab="habilidades" tabindex="-1">Habilidades</button>
+        <button type="button" role="tab" class="admin-tab" aria-selected="false" aria-controls="tab-projetos" id="btn-tab-projetos" data-tab="projetos" tabindex="-1">Projetos</button>
+        <button type="button" role="tab" class="admin-tab" aria-selected="false" aria-controls="tab-publicar" id="btn-tab-publicar" data-tab="publicar" tabindex="-1">Publicar &amp; GitHub</button>
+      </div>
+
+      <div class="admin-body">
+        <!-- Aba 1: Perfil e Contato -->
+        <section role="tabpanel" id="tab-perfil" aria-labelledby="btn-tab-perfil" class="admin-tabpanel">
+          <form id="form-profile" class="admin-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="input-fullName">Nome completo *</label>
+                <input type="text" id="input-fullName" name="fullName" required placeholder="Ex: Mariana Costa" />
+              </div>
+              <div class="form-field">
+                <label for="input-role">Cargo / Título profissional *</label>
+                <input type="text" id="input-role" name="role" required placeholder="Ex: Desenvolvedora Front-end" />
+              </div>
+              <div class="form-field form-field-full">
+                <label for="input-headline">Frase de apresentação (Hero)</label>
+                <textarea id="input-headline" name="headline" rows="2" placeholder="Resumo curto de impacto profissional"></textarea>
+              </div>
+              <div class="form-field">
+                <label for="input-location">Localização / Modalidade</label>
+                <input type="text" id="input-location" name="location" placeholder="Ex: São Paulo, SP — Remoto" />
+              </div>
+              <div class="form-field">
+                <label for="input-email">E-mail de contato</label>
+                <input type="email" id="input-email" name="email" placeholder="nome@dominio.com" />
+              </div>
+              <div class="form-field">
+                <label for="input-phone">Telefone / WhatsApp</label>
+                <input type="tel" id="input-phone" name="phone" placeholder="+55 (11) 99999-0000" />
+              </div>
+              <div class="form-field">
+                <label for="input-linkedin">LinkedIn (URL)</label>
+                <input type="url" id="input-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..." />
+              </div>
+              <div class="form-field">
+                <label for="input-github">GitHub (URL)</label>
+                <input type="url" id="input-github" name="github" placeholder="https://github.com/..." />
+              </div>
+              <div class="form-field">
+                <label for="input-website">Portfólio / Site (URL)</label>
+                <input type="url" id="input-website" name="website" placeholder="https://seusite.dev" />
+              </div>
+            </div>
+
+            <hr class="admin-divider" />
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="input-avatarUrl">Foto de perfil (URL ou envio local)</label>
+                <input type="url" id="input-avatarUrl" name="avatarUrl" placeholder="https://... ou envie uma imagem abaixo" />
+                <div class="file-upload-row">
+                  <label class="btn btn-outline btn-sm file-btn" for="input-avatarFile">Carregar imagem</label>
+                  <input type="file" id="input-avatarFile" accept="image/*" class="sr-only" />
+                  <button type="button" class="btn btn-subtle btn-sm" id="clear-avatar-btn">Usar iniciais</button>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="input-accentColor">Cor de destaque da página</label>
+                <div class="color-picker-row">
+                  <input type="color" id="input-accentColor" name="accentColor" value="#0f766e" />
+                  <span class="color-presets" role="group" aria-label="Cores sugeridas">
+                    <button type="button" class="color-swatch" data-color="#0f766e" style="--swatch:#0f766e" aria-label="Verde Petróleo"></button>
+                    <button type="button" class="color-swatch" data-color="#2563eb" style="--swatch:#2563eb" aria-label="Azul Cobalto"></button>
+                    <button type="button" class="color-swatch" data-color="#4f46e5" style="--swatch:#4f46e5" aria-label="Índigo"></button>
+                    <button type="button" class="color-swatch" data-color="#1e293b" style="--swatch:#1e293b" aria-label="Grafite"></button>
+                    <button type="button" class="color-swatch" data-color="#be123c" style="--swatch:#be123c" aria-label="Carmim"></button>
+                  </span>
+                </div>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="input-showAvailability" name="showAvailability" />
+                  <span>Exibir selo de disponibilidade no topo</span>
+                </label>
+                <input type="text" id="input-availabilityText" name="availabilityText" placeholder="Ex: Disponível para oportunidades" aria-label="Texto do selo de disponibilidade" />
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <!-- Aba 2: Sobre e Destaques -->
+        <section role="tabpanel" id="tab-sobre" aria-labelledby="btn-tab-sobre" class="admin-tabpanel" hidden>
+          <div class="admin-form">
+            <div class="form-field">
+              <label for="input-aboutSummary">Resumo profissional</label>
+              <textarea id="input-aboutSummary" rows="5" placeholder="Descreva sua trajetória, especialidades e objetivos..."></textarea>
+            </div>
+
+            <div class="admin-subsection-header">
+              <h3>Indicadores de Destaque (máx. 4)</h3>
+              <button type="button" class="btn btn-outline btn-sm" id="add-highlight-btn">+ Adicionar destaque</button>
+            </div>
+            <div id="admin-highlights-list" class="admin-items-list"></div>
+          </div>
+        </section>
+
+        <!-- Aba 3: Experiência -->
+        <section role="tabpanel" id="tab-experiencia" aria-labelledby="btn-tab-experiencia" class="admin-tabpanel" hidden>
+          <div class="admin-subsection-header">
+            <h3>Experiências Profissionais</h3>
+            <button type="button" class="btn btn-primary btn-sm" id="add-experience-btn">+ Nova experiência</button>
+          </div>
+          <div id="admin-experience-list" class="admin-items-list"></div>
+        </section>
+
+        <!-- Aba 4: Formação -->
+        <section role="tabpanel" id="tab-formacao" aria-labelledby="btn-tab-formacao" class="admin-tabpanel" hidden>
+          <div class="admin-subsection-header">
+            <h3>Formação &amp; Certificações</h3>
+            <button type="button" class="btn btn-primary btn-sm" id="add-education-btn">+ Nova formação</button>
+          </div>
+          <div id="admin-education-list" class="admin-items-list"></div>
+        </section>
+
+        <!-- Aba 5: Habilidades -->
+        <section role="tabpanel" id="tab-habilidades" aria-labelledby="btn-tab-habilidades" class="admin-tabpanel" hidden>
+          <div class="admin-subsection-header">
+            <h3>Grupos de Habilidades</h3>
+            <button type="button" class="btn btn-primary btn-sm" id="add-skill-btn">+ Novo grupo</button>
+          </div>
+          <p class="admin-hint">Separe as habilidades por vírgula (ex: HTML5, CSS3, JavaScript, Figma).</p>
+          <div id="admin-skills-list" class="admin-items-list"></div>
+        </section>
+
+        <!-- Aba 6: Projetos -->
+        <section role="tabpanel" id="tab-projetos" aria-labelledby="btn-tab-projetos" class="admin-tabpanel" hidden>
+          <div class="admin-subsection-header">
+            <h3>Projetos em Destaque</h3>
+            <button type="button" class="btn btn-primary btn-sm" id="add-project-btn">+ Novo projeto</button>
+          </div>
+          <div id="admin-projects-list" class="admin-items-list"></div>
+        </section>
+
+        <!-- Aba 7: Publicar no GitHub & Backup -->
+        <section role="tabpanel" id="tab-publicar" aria-labelledby="btn-tab-publicar" class="admin-tabpanel" hidden>
+          <div class="publish-guide">
+            <div class="info-callout">
+              <h3>Como publicar suas alterações no GitHub Pages</h3>
+              <p>
+                As alterações feitas aqui ficam salvas imediatamente no seu navegador (<code>localStorage</code>) para você testar.
+                Como o GitHub Pages é uma hospedagem estática, siga estes 3 passos para tornar suas mudanças públicas para todos os visitantes:
+              </p>
+              <ol>
+                <li>Clique em <strong>Baixar <code>resume.json</code></strong> abaixo.</li>
+                <li>Substitua o arquivo <code>data/resume.json</code> no seu repositório do GitHub pelo arquivo baixado.</li>
+                <li>Faça o <code>commit</code> e <code>push</code> — em instantes o site atualizado estará no ar!</li>
+              </ol>
+            </div>
+
+            <div class="publish-actions">
+              <button type="button" class="btn btn-primary" id="export-json-btn">
+                Baixar resume.json
+              </button>
+              <button type="button" class="btn btn-outline" id="copy-json-btn">
+                Copiar JSON
+              </button>
+              <label class="btn btn-outline file-btn" for="import-json-input">
+                Importar arquivo JSON
+              </label>
+              <input type="file" id="import-json-input" accept="application/json,.json" class="sr-only" />
+              <button type="button" class="btn btn-danger-outline" id="reset-data-btn">
+                Restaurar dados padrão
+              </button>
+            </div>
+
+            <div class="form-field">
+              <label for="json-preview-box">Pré-visualização do arquivo <code>data/resume.json</code></label>
+              <textarea id="json-preview-box" class="code-textarea" rows="10" readonly></textarea>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="admin-footer">
+        <span class="save-indicator" id="save-indicator">Alterações salvas localmente</span>
+        <div class="admin-footer-actions">
+          <button type="button" class="btn btn-primary" id="done-admin-btn">Concluir e visualizar página</button>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="./js/default-data.js"></script>
+  <script src="./js/app.js"></script>
+  <script src="./js/admin.js"></script>
+</body>
+</html>
